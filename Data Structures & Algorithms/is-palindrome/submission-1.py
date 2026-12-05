@@ -1,0 +1,5 @@
+class Solution:
+    def isPalindrome(self, s: str) -> bool:
+        cleaned_string = "".join(s.split())
+        cleaned_string = [cg.lower() for cg in cleaned_string if cg.isalnum()]
+        return cleaned_string == cleaned_string[::-1]
